@@ -1,16 +1,23 @@
 # Nabeel Ahmed Shaikh — Portfolio
 
-A lightweight static portfolio site. It uses plain HTML, CSS, and JavaScript, so no build tools or dependencies are required.
+A personal portfolio website showcasing my software projects, interests, and development work.
 
-## Preview locally
+**Live site:** [nabeelsh05.github.io/nabeel-builds](https://nabeelsh05.github.io/nabeel-builds/)
 
-Open `index.html` in a browser.
+## Featured projects
 
-## Publish with GitHub Pages
+- **[ForgeFit AI](https://github.com/nabeelsh05/forgefit-ai)** — An AI-powered fitness and nutrition planning application built with Flask, SQLite, and Google Gemini.
+- **[8bit Gaming Demo](https://github.com/nabeelsh05/8bit-gaming-demo)** — A retro-inspired gaming café website concept built to explore web design and front-end development.
+- **[TeamFlow](https://github.com/nabeelsh05/TeamFlow)** — A project management platform in early development. Requirements and technical design are complete; implementation is planned.
 
-1. Create a GitHub repository for the portfolio (for example, `nabeelsh05.github.io`).
-2. Add the files in this folder to the repository root and push them to GitHub.
-3. In the repository, open **Settings → Pages** and choose **Deploy from a branch**, then select `main` and `/ (root)`.
-4. Save. GitHub Pages will publish the site at the repository’s Pages URL.
+## Built with
 
-The contact buttons use `mailto:` without an address because an email address was not provided. Replace the empty recipient in `index.html` with your preferred public email address when ready.
+HTML · CSS · JavaScript
+
+## Run locally
+
+Clone the repository, then open `index.html` in a browser. You can also use the Live Server extension in VS Code.
+
+## Contact
+
+[Email](mailto:nabeel.sh3110@gmail.com) · [GitHub](https://github.com/nabeelsh05)
