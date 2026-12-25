@@ -130,3 +130,28 @@
   background: #fff;
   line-height: 1.3;
 }
+
+.project-title-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.project-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 8px;
+  border: 1px solid #d8d6ce;
+  color: #77776e;
+  font: 8px var(--mono);
+  letter-spacing: .04em;
+}
+
+.project-status i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #d99b54;
+}
